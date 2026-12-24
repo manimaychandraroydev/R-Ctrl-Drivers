@@ -1,0 +1,12 @@
+{
+  "model": "Tenda N301",
+  "auth_type": "MD5",
+  "login_url": "/login/Auth",
+  "features": ["wifi_24g", "bandwidth_limit", "device_block", "reboot"],
+  "endpoints": {
+    "status": "/goform/getStatus",
+    "wifi_save": "/goform/WifiBasicSet",
+    "device_list": "/goform/getOnlineList",
+    "block_device": "/goform/setBlackRule"
+  }
+}
