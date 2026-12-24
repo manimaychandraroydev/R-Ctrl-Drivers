@@ -1,0 +1,10 @@
+{
+  "plugin_id": "mercusys_all",
+  "model": "Mercusys Universal",
+  "generation": "Wi-Fi 4–7",
+  "auth_type": "BASIC_AUTH",
+  "login_url": "/?code=2&asyn=1",
+  "max_channel_width": 160,
+  "ui_modules": ["band_24g", "band_5g", "channel_width", "connected_devices", "reboot"],
+  "endpoints": { "wifi_save": "/?code=1&asyn=0", "block_device": "/?code=1&asyn=0", "reboot": "/?code=6&asyn=0" }
+}
