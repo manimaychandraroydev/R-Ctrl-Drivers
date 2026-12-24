@@ -1,0 +1,10 @@
+{
+  "plugin_id": "tplink_all",
+  "model": "TP-Link Archer / AX",
+  "generation": "Wi-Fi 5/6/7",
+  "auth_type": "AES_TOKEN",
+  "login_url": "/cgi-bin/luci/;stok=/login?form=login",
+  "max_channel_width": 160,
+  "ui_modules": ["band_24g", "band_5g", "wifi6_ofdma_twt", "channel_width", "connected_devices", "reboot"],
+  "endpoints": { "wifi_save": "/cgi-bin/luci/;stok={TOKEN}/admin/wireless?form=wireless_2g", "block_device": "/cgi-bin/luci/;stok={TOKEN}/admin/access_control?form=black_list", "reboot": "/cgi-bin/luci/;stok={TOKEN}/admin/system?form=reboot" }
+}
