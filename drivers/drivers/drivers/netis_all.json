@@ -1,0 +1,10 @@
+{
+  "plugin_id": "netis_all",
+  "model": "Netis Universal",
+  "generation": "Wi-Fi 4–6",
+  "auth_type": "BASIC_AUTH",
+  "login_url": "/cgi-bin-igd/netcore_get.cgi",
+  "max_channel_width": 80,
+  "ui_modules": ["band_24g", "band_5g", "channel_width", "connected_devices", "reboot"],
+  "endpoints": { "wifi_save": "/cgi-bin-igd/netcore_set.cgi", "block_device": "/cgi-bin-igd/netcore_mac_filter.cgi", "reboot": "/cgi-bin-igd/netcore_reboot.cgi" }
+}
