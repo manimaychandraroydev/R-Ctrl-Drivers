@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "app_name": "R-Ctrl",
+  "drivers": [
+    {
+      "id": "tenda_all",
+      "brand": "Tenda",
+      "model": "N / F / AC Series",
+      "generation": "Wi-Fi 4/5",
+      "mac_prefix": ["C8:3A:35", "CC:2D:21", "04:95:E6", "D8:32:14"],
+      "page_title": "Tenda",
+      "driver_file": "drivers/tenda_all.json"
+    },
+    {
+      "id": "tplink_all",
+      "brand": "TP-Link",
+      "model": "WR / Archer / AX / BE",
+      "generation": "Wi-Fi 4–7",
+      "mac_prefix": ["50:C7:BF", "98:DA:C4", "B0:BE:76", "14:EB:B6"],
+      "page_title": "TP-Link",
+      "driver_file": "drivers/tplink_all.json"
+    },
+    {
+      "id": "mercusys_all",
+      "brand": "Mercusys",
+      "model": "MW / AC / MR / Halo",
+      "generation": "Wi-Fi 4–7",
+      "mac_prefix": ["E8:48:B8", "30:B5:C2", "8C:A6:DF", "C0:06:C3"],
+      "page_title": "MERCUSYS",
+      "driver_file": "drivers/mercusys_all.json"
+    },
+    {
+      "id": "netis_all",
+      "brand": "Netis",
+      "model": "WF / N Series",
+      "generation": "Wi-Fi 4–6",
+      "mac_prefix": ["04:8D:38", "E4:BE:ED"],
+      "page_title": "netis",
+      "driver_file": "drivers/netis_all.json"
+    },
+    {
+      "id": "huawei_onu",
+      "brand": "Huawei",
+      "model": "GPON Fiber ONU / Mesh",
+      "generation": "Fiber / Wi-Fi 6",
+      "mac_prefix": ["00:E0:FC", "48:46:FB", "70:72:3C"],
+      "page_title": "Huawei",
+      "driver_file": "drivers/huawei_onu.json"
+    }
+  ]
+}
