@@ -1,0 +1,10 @@
+{
+  "plugin_id": "huawei_onu",
+  "model": "Huawei GPON / Mesh",
+  "generation": "Fiber / Wi-Fi 6",
+  "auth_type": "SHA256",
+  "login_url": "/asp/GetRandCount.asp",
+  "max_channel_width": 160,
+  "ui_modules": ["fiber_optical_power", "band_24g", "band_5g", "connected_devices", "reboot"],
+  "endpoints": { "wifi_save": "/html/amp/wlanbasic/set.cgi", "block_device": "/html/bbsp/macfilter/set.cgi", "reboot": "/html/ssmp/reset/set.cgi" }
+}
