@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "app_name": "R-Ctrl",
+  "drivers": [
+    {
+      "id": "tenda_n301",
+      "brand": "Tenda",
+      "model": "N301",
+      "generation": "Wi-Fi 4",
+      "mac_prefix": ["C8:3A:35", "CC:2D:21"],
+      "page_title": "Tenda Wireless Router",
+      "driver_file": "drivers/tenda_n301.json"
+    },
+    {
+      "id": "tplink_archer",
+      "brand": "TP-Link",
+      "model": "Archer Series",
+      "generation": "Wi-Fi 5/6",
+      "mac_prefix": ["50:C7:BF", "98:DA:C4", "B0:BE:76"],
+      "page_title": "Archer",
+      "driver_file": "drivers/tplink_archer.json"
+    }
+  ]
+}
