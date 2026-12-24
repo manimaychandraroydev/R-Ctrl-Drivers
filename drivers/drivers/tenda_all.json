@@ -1,0 +1,10 @@
+{
+  "plugin_id": "tenda_all",
+  "model": "Tenda Universal",
+  "generation": "Wi-Fi 4/5",
+  "auth_type": "MD5",
+  "login_url": "/login/Auth",
+  "max_channel_width": 80,
+  "ui_modules": ["band_24g", "band_5g", "channel_width", "connected_devices", "reboot"],
+  "endpoints": { "wifi_save": "/goform/WifiBasicSet", "block_device": "/goform/setBlackRule", "reboot": "/goform/sysReboot" }
+}
